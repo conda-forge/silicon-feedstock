@@ -1,5 +1,5 @@
 {% set name = "silicon" %}
-{% set version = "0.5.3" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Aloxaf/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 56e7f3be4118320b64e37a174cc2294484e27b019c59908c0a96680a5ae3ad58
+  sha256: 265912240fd2a75cfea1538f711c844cf27b7dfe673e5b287d7aab9852702f7d
 
 build:
   number: 0
